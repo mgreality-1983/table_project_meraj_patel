@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Status Code Tables</title>
+
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Status Code Reference</h1>
+
+    <input
+        id="searchInput"
+        type="search"
+        placeholder="Search code, warning, description..."
+        aria-label="Search table data">
+</header>
+
+<main>
+
+<section>
+    <h2>Status Code Table</h2>
+
+    <div class="desktop-table">
+        <table id="statusTable">
+            <thead>
+                <tr>
+                    <th>Major</th>
+                    <th>Minor</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <div id="statusCards" class="mobile-cards"></div>
+</section>
+
+<section>
+    <h2>Menu Navigation</h2>
+
+    <div class="desktop-table">
+        <table id="menuTable">
+            <thead>
+                <tr>
+                    <th>Display</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <div id="menuCards" class="mobile-cards"></div>
+</section>
+
+</main>
+
+<script src="data/tables.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
